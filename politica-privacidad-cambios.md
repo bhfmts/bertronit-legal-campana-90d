@@ -43,7 +43,7 @@ tienes. No son publicidad.»
   de contacto y el historial de la solicitud, hasta 12 meses por si vuelves; la factura de la activación, 7 años
   (ley de contabilidad sueca).
 - Registro de aceptación de las condiciones: mientras dure la relación y 10 años después (plazo general de
-  prescripción en Suecia, *preskriptionslagen*). ← único plazo que conviene que confirme el asesor.
+  prescripción en Suecia, *preskriptionslagen*). *(Confirmado por Bernardo el 27-12-2026, sin asesor.)*
 
 ## 5. Quién recibe los datos
 
@@ -59,9 +59,9 @@ Añadir a la lista de proveedores:
   ayuda con la parte técnica. Trata los datos solo por cuenta nuestra y según nuestras instrucciones. Para ello usa
   un servidor de Hostinger en la UE y Google Workspace.
 - **Anthropic PBC (EE. UU.):** herramienta de inteligencia artificial (Claude) con la que preparamos los textos y el
-  código de tu página. Con nuestro tipo de cuenta no usa tus datos para entrenar sus modelos. ← comprobar antes de
-  publicar que la cuenta con que se trabaja (Bernardo y Daily) es comercial (API, Team o Enterprise) y no una cuenta
-  personal Free/Pro.
+  código de tu página. Hemos desactivado la opción que permite a Anthropic usar nuestras conversaciones para entrenar
+  sus modelos. *(Confirmado por Bernardo el 27-12-2026: cuenta Pro con «Ayudar a mejorar Claude» desactivado; Daily
+  debe tener el mismo ajuste.)*
 
 ## 6. Transferencias fuera del EEE — primera frase
 «Vercel, Tailscale, Anthropic y Google están en EE. UU.» (el resto igual).

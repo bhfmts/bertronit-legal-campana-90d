@@ -8,8 +8,8 @@ queda igual.
 ## Cabecera
 «Última actualización: [fecha de publicación]».
 
-> Dirección de la sección 1: **Ankdammsgatan 36, 171 64 Solna** (08-12-2026). El código 171 64 es el registrado
-> (allabolag.se, hitta.se); el registro escribe «Ankdammnsgatan», con una errata que hay que corregir en Bolagsverket.
+> Dirección de la sección 1: **Ankdammsgatan 36, 171 67 Solna** (corregida 27-12-2026). 171 67 es el código real de
+> la calle (hitta.se); Bolagsverket tenía «Ankdammnsgatan» y 171 64, y Bernardo pidió la corrección el 27-12-2026.
 
 ## 2. Qué datos tratamos — apartado nuevo después de «Formulario de contacto»
 
